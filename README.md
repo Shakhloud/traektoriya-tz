@@ -1,24 +1,37 @@
-# tz-project
+# Приложение для управления автомобилями
 
-## Project setup
-```
+Vue 3 приложение для управления автомобилями с интерактивной картой.
+
+## Возможности
+
+- 🚗 Просмотр, создание, редактирование и удаление автомобилей
+- 🗺️ Интерактивная карта с расположением автомобилей
+- 🎨 Современный интерфейс на TypeScript
+- 💾 Локальное хранилище для сохранения данных
+- 🔄 Сортировка по году и цене
+- 📍 Карта с маркерами автомобилей
+
+## Технологии
+
+- Vue 3 с Composition API
+- TypeScript
+- Vuex для управления состоянием
+- Leaflet для карт
+- Axios для API запросов
+- Local Storage для хранения данных
+
+## Установка и запуск
+
+```bash
+# Установка зависимостей
 npm install
-```
 
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
+# Запуск development сервера
+npm run dev
 
-### Compiles and minifies for production
-```
+# Сборка для production
 npm run build
-```
 
-### Lints and fixes files
+# Просмотр сборки
+npm run preview
 ```
-npm run lint
-```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
